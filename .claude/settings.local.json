@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Find D:\\\\franc\\\\ruka_learns\\\\ACM_SecretaryHub\\\\frontend *)",
+      "Bash(Find D:\\\\franc\\\\ruka_learns\\\\ACM_SecretaryHub *)"
+    ]
+  }
+}
